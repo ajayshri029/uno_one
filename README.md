@@ -5,8 +5,12 @@ Zero-library register-level C drivers and SimulIDE simulations for GPIO, 16x2 HD
 ## TFT Display Demos (SimulIDE)
 
 ### 1. Hexane Hindi Telemetry Dashboard (Clock, Date, Temp, AQI, 2% Battery Alert)
-![Hindi Dashboard Demo](./media/tft_hindi_dash.mp4)
+![Hindi Dashboard Demo](./media/tft_hindi_dash.mp4) 
 
+https://github.com/user-attachments/assets/448be9fa-4692-4775-bf88-14f6b1d53ef0
+
+
+ 
 ### 2. Analog + Digital Hybrid Clock (`PROGMEM` 60-Entry Trig Table)
 ![Analog Digital Clock Demo](./media/tft_analog.mp4)
 
