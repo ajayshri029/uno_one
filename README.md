@@ -14,6 +14,10 @@ https://github.com/user-attachments/assets/448be9fa-4692-4775-bf88-14f6b1d53ef0
 ### 2. Analog + Digital Hybrid Clock (`PROGMEM` 60-Entry Trig Table)
 ![Analog Digital Clock Demo](./media/tft_analog.mp4)
 
+https://github.com/user-attachments/assets/622e421a-86fd-441e-8be2-158b7902abb4
+
+
+
 ### 3. 12-Hour Digital Clock & Calendar Rollover (`DD/MM/YYYY` + `AM/PM`)
 ![Digital Clock Demo](./media/tft_clock.mp4)
 
