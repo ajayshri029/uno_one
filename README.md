@@ -1,0 +1,30 @@
+# Bare-Metal AVR Projects (`ATmega328P` / Arduino Uno)
+
+Zero-library register-level C drivers and SimulIDE simulations for GPIO, 16x2 HD44780 LCDs, and 240x320 ILI9341 SPI TFT displays.
+
+## TFT Display Demos (SimulIDE)
+
+### 1. Hexane Hindi Telemetry Dashboard (Clock, Date, Temp, AQI, 2% Battery Alert)
+![Hindi Dashboard Demo](./media/tft_hindi_dash.mp4)
+
+### 2. Analog + Digital Hybrid Clock (`PROGMEM` 60-Entry Trig Table)
+![Analog Digital Clock Demo](./media/tft_analog.mp4)
+
+### 3. 12-Hour Digital Clock & Calendar Rollover (`DD/MM/YYYY` + `AM/PM`)
+![Digital Clock Demo](./media/tft_clock.mp4)
+
+## SimulIDE ILI9341 5-Pin Wiring
+
+| ILI9341 Pin | Arduino Uno Pin | ATmega328P Pin |
+| :--- | :--- | :--- |
+| `CS` | D10 | `PB2` |
+| `RST` | D8 | `PB0` |
+| `D/C` | D9 | `PB1` |
+| `SDI` (MOSI) | D11 | `PB3` |
+| `SCK` | D13 | `PB5` |
+
+## Build Commands
+```bash
+avr-gcc -Os -DF_CPU=16000000UL -mmcu=atmega328p -Wall -Wextra -o firmware.elf main.c
+avr-objcopy -O ihex -R .eeprom firmware.elf firmware.hex
+```
