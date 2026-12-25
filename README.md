@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/ceed6761-9ba3-4d67-aa8b-00b13a57b8e9
+
 # Bare-Metal AVR Projects (`ATmega328P` / Arduino Uno)
 
 Zero-library register-level C drivers and SimulIDE simulations for GPIO, 16x2 HD44780 LCDs, and 240x320 ILI9341 SPI TFT displays.
